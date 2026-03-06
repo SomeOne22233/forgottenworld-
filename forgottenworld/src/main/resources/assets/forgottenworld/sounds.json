@@ -1,0 +1,58 @@
+{
+  "ambient.whisper": {
+    "sounds": ["forgottenworld:ambient/whisper"],
+    "subtitle": "Something whispers..."
+  },
+  "ambient.heartbeat": {
+    "sounds": ["forgottenworld:ambient/heartbeat"],
+    "subtitle": "A heartbeat in the dark"
+  },
+  "ambient.distant_scream": {
+    "sounds": ["forgottenworld:ambient/distant_scream"],
+    "subtitle": "A distant scream"
+  },
+  "ambient.static": {
+    "sounds": ["forgottenworld:ambient/static"],
+    "subtitle": "Static..."
+  },
+  "entity.watcher.idle": {
+    "sounds": ["forgottenworld:entity/watcher/idle1", "forgottenworld:entity/watcher/idle2"],
+    "subtitle": "The Watcher stirs"
+  },
+  "entity.watcher.hurt": {
+    "sounds": ["forgottenworld:entity/watcher/hurt"],
+    "subtitle": "The Watcher recoils"
+  },
+  "entity.watcher.death": {
+    "sounds": ["forgottenworld:entity/watcher/death"],
+    "subtitle": "The Watcher falls silent"
+  },
+  "entity.watcher.ambient": {
+    "sounds": ["forgottenworld:entity/watcher/ambient"],
+    "subtitle": "Something watches you"
+  },
+  "entity.remnant.idle": {
+    "sounds": ["forgottenworld:entity/remnant/idle"],
+    "subtitle": "A familiar sound"
+  },
+  "entity.remnant.hurt": {
+    "sounds": ["forgottenworld:entity/remnant/hurt"],
+    "subtitle": "The Remnant cries out"
+  },
+  "entity.remnant.death": {
+    "sounds": ["forgottenworld:entity/remnant/death"],
+    "subtitle": "The Remnant fades"
+  },
+  "item.cursed_artifact.use": {
+    "sounds": ["forgottenworld:item/cursed_use"],
+    "subtitle": "The artifact pulses"
+  },
+  "dimension.enter": {
+    "sounds": ["forgottenworld:dimension/enter"],
+    "subtitle": "Reality tears"
+  },
+  "item.lore_book.open": {
+    "sounds": ["forgottenworld:item/book_open"],
+    "subtitle": "Pages turn"
+  }
+}

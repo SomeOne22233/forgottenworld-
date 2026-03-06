@@ -1,0 +1,26 @@
+{
+  "type": "forgottenworld:forgotten_world",
+  "generator": {
+    "type": "minecraft:flat",
+    "settings": {
+      "biomes": "forgottenworld:forgotten_wastes",
+      "lakes": false,
+      "features": true,
+      "layers": [
+        {
+          "block": "minecraft:bedrock",
+          "height": 1
+        },
+        {
+          "block": "forgottenworld:forgotten_stone",
+          "height": 50
+        },
+        {
+          "block": "forgottenworld:void_moss",
+          "height": 1
+        }
+      ],
+      "structure_overrides": []
+    }
+  }
+}
